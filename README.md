@@ -28,3 +28,6 @@ During the development of this project, practical knowledge of Python programmin
 In conclusion, the Weather App (CLI) is a simple yet practical Python project that demonstrates the integration of programming concepts with real-time weather data retrieval. It provides a strong foundation for developing more advanced applications, such as weather forecasting systems with graphical user interfaces, five-day forecasts, and weather data visualization. Overall, this internship task was a valuable learning experience that improved programming skills and provided a better understanding of practical software development using Python.
 
 OUTPUT:
+<img width="1441" height="783" alt="TASK-1(a) png" src="https://github.com/user-attachments/assets/634f66bb-45d7-4021-a3f4-2797f4cb5a15" />
+<img width="1447" height="777" alt="TASK-1(b) png" src="https://github.com/user-attachments/assets/d0b382b9-e70f-43d3-a244-2d2254031ffe" />
+
